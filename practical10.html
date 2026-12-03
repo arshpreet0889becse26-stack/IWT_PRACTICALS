@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <title>Accessible Student Portal</title>
+
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fb;
+            color: #222;
+            line-height: 1.6;
+        }
+
+
+        /* Skip Link */
+        .skip-link {
+            position: absolute;
+            left: -9999px;
+            top: 10px;
+            background-color: white;
+            color: black;
+            padding: 10px;
+        }
+
+
+        .skip-link:focus {
+            left: 10px;
+            z-index: 1000;
+        }
+
+
+        /* Header */
+        header {
+            background-color: #183153;
+            color: white;
+            padding: 25px;
+        }
+
+
+        header h1 {
+            margin: 0;
+        }
+
+
+        /* Navigation */
+        nav {
+            margin-top: 15px;
+        }
+
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 25px;
+        }
+
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+
+        /*
+        Keyboard focus
+        */
+        nav a:focus,
+        button:focus,
+        input:focus,
+        textarea:focus,
+        select:focus {
+            outline: 3px solid #f4c542;
+            outline-offset: 2px;
+        }
+
+
+        /* Main */
+        main {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+
+        section {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+        }
+
+
+        /* Image */
+        .college-image {
+            width: 100%;
+            max-width: 700px;
+            height: auto;
+            display: block;
+            margin-top: 15px;
+            border-radius: 8px;
+        }
+
+
+        /* Courses */
+        li {
+            margin: 8px 0;
+        }
+
+
+        /* Form */
+        label {
+            display: block;
+            font-weight: bold;
+            margin-top: 15px;
+            margin-bottom: 5px;
+        }
+
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+
+        textarea {
+            resize: vertical;
+        }
+
+
+        button {
+            margin-top: 20px;
+            padding: 11px 20px;
+            border: none;
+            border-radius: 6px;
+            background-color: #2563eb;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+
+        button:hover {
+            background-color: #174db3;
+        }
+
+
+        /* Footer */
+        footer {
+            text-align: center;
+            background-color: #183153;
+            color: white;
+            padding: 20px;
+        }
+
+
+        /* Mobile */
+        @media (max-width: 600px) {
+
+
+            header {
+                padding: 20px;
+            }
+
+
+            nav a {
+                display: block;
+                margin: 8px 0;
+            }
+
+
+            main {
+                margin: 15px auto;
+                padding: 10px;
+            }
+
+
+        }
+    </style>
+</head>
+
+
+
+
+<body>
+
+
+    <!-- Skip navigation link for keyboard users -->
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+
+
+
+    <!-- Semantic Header -->
+    <header>
+
+
+        <h1>MyCollege Student Portal</h1>
+
+
+        <!-- Semantic Navigation -->
+        <nav aria-label="Main navigation">
+
+
+            <a href="#home">
+                Home
+            </a>
+
+
+            <a href="#courses">
+                Courses
+            </a>
+
+
+            <a href="#support">
+                Student Support
+            </a>
+
+
+        </nav>
+
+
+    </header>
+
+
+
+
+    <!-- Main Content -->
+    <main id="main-content">
+
+
+
+
+        <!-- Home Section -->
+        <section id="home">
+
+
+            <h2>Welcome to Student Portal</h2>
+
+
+            <p>
+                Welcome to the college student portal.
+                Access your courses and student support
+                services from one place.
+            </p>
+
+
+            <!-- Alternative text for image -->
+            <img src="../Screenshots/chitkara.png" alt="College campus building"
+                class="college-image">
+
+
+        </section>
+
+
+
+
+        <!-- Courses Section -->
+        <section id="courses">
+
+
+            <h2>Available Courses</h2>
+
+
+            <ul>
+
+
+                <li>
+                    Web Technology
+                </li>
+
+
+                <li>
+                    Programming in C
+                </li>
+
+
+                <li>
+                    Linear Algebra
+                </li>
+
+
+                <li>
+                    Computer Science Engineering
+                </li>
+
+
+            </ul>
+
+
+        </section>
+
+
+
+
+        <!-- Student Support Section -->
+        <section id="support">
+
+
+            <h2>Student Support</h2>
+
+
+            <p>
+                Fill in the form below to contact student support.
+            </p>
+
+
+
+
+            <!-- Accessible Form -->
+            <form>
+
+
+
+
+                <!-- Meaningful label -->
+                <label for="studentName">
+                    Full Name
+                </label>
+
+
+                <input type="text" id="studentName" name="studentName" placeholder="Enter your full name" required
+                    aria-required="true">
+
+
+
+
+                <!-- Email -->
+                <label for="email">
+                    Email Address
+                </label>
+
+
+                <input type="email" id="email" name="email" placeholder="Enter your email" required aria-required="true"
+                    aria-describedby="emailHelp">
+
+
+                <small id="emailHelp">
+                    Please enter a valid email address.
+                </small>
+
+
+
+
+                <!-- Dropdown -->
+                <label for="subject">
+                    Select Subject
+                </label>
+
+
+                <select id="subject" name="subject">
+
+
+                    <option value="attendance">
+                        Attendance
+                    </option>
+
+
+                    <option value="course">
+                        Course Related
+                    </option>
+
+
+                    <option value="fees">
+                        Fees
+                    </option>
+
+
+                    <option value="other">
+                        Other
+                    </option>
+
+
+                </select>
+
+
+
+
+                <!-- Textarea -->
+                <label for="message">
+                    Your Message
+                </label>
+
+
+                <textarea id="message" name="message" rows="5" placeholder="Enter your message"
+                    aria-label="Student support message">
+                </textarea>
+
+
+
+
+                <!-- Submit button -->
+                <button type="submit">
+                    Send Query
+                </button>
+
+
+            </form>
+
+
+        </section>
+
+
+    </main>
+
+
+
+
+    <!-- Semantic Footer -->
+    <footer>
+
+
+        <p>
+            &copy; 2026 MyCollege Student Portal
+        </p>
+
+
+    </footer>
+
+
+</body>
+
+
+</html>

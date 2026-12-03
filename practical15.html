@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus News Portal</title>
+
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            color: #222;
+        }
+
+
+        header {
+            background-color: #14213d;
+            color: white;
+            padding: 3vh 5vw;
+        }
+
+
+        header h1 {
+            font-size: 4vw;
+            margin: 0;
+        }
+
+
+        header p {
+            font-size: 1.1rem;
+            margin: 8px 0 0;
+        }
+
+
+        nav {
+            background-color: #1f3c68;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            padding: 1rem;
+        }
+
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 1rem;
+        }
+
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 3vh auto;
+        }
+
+
+        .breaking {
+            background-color: white;
+            border-left: 5px solid #e63946;
+            padding: 1rem;
+            margin-bottom: 2rem;
+        }
+
+
+        .breaking strong {
+            color: #e63946;
+        }
+
+
+        .news-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 2rem;
+        }
+
+
+        .main-news,
+        .side-news {
+            background-color: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+        }
+
+
+        .main-news h2 {
+            font-size: 2rem;
+            margin-top: 0;
+        }
+
+
+        .main-news p {
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+
+        .side-news h3 {
+            font-size: 1.3rem;
+            margin-top: 0;
+        }
+
+
+        .article {
+            border-bottom: 1px solid #ddd;
+            padding: 1rem 0;
+        }
+
+
+        .article:last-child {
+            border-bottom: none;
+        }
+
+
+        .article h4 {
+            margin: 0 0 0.5rem;
+        }
+
+
+        footer {
+            margin-top: 5vh;
+            background-color: #14213d;
+            color: white;
+            text-align: center;
+            padding: 2vh;
+            font-size: 0.9rem;
+        }
+
+
+        /* Tablet breakpoint */
+        @media (max-width: 900px) {
+            header h1 {
+                font-size: 6vw;
+            }
+
+
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+
+
+            .container {
+                width: 92%;
+            }
+
+
+            nav {
+                gap: 1rem;
+            }
+        }
+
+
+        /* Mobile breakpoint */
+        @media (max-width: 600px) {
+            header {
+                padding: 4vh 5vw;
+            }
+
+
+            header h1 {
+                font-size: 9vw;
+            }
+
+
+            header p {
+                font-size: 0.95rem;
+            }
+
+
+            nav {
+                flex-direction: column;
+                align-items: center;
+                gap: 0.7rem;
+            }
+
+
+            .container {
+                width: 94%;
+                margin: 2vh auto;
+            }
+
+
+            .main-news,
+            .side-news {
+                padding: 1rem;
+            }
+
+
+            .main-news h2 {
+                font-size: 1.5rem;
+            }
+
+
+            .breaking {
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+
+
+<body>
+
+
+    <header>
+        <h1>Campus News</h1>
+        <p>Your daily source for the latest college news</p>
+    </header>
+
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Campus</a>
+        <a href="#">Technology</a>
+        <a href="#">Sports</a>
+        <a href="#">Events</a>
+    </nav>
+
+
+    <div class="container">
+
+
+        <div class="breaking">
+            <strong>Breaking News:</strong>
+            Annual college fest registrations are now open.
+        </div>
+
+
+        <div class="news-grid">
+
+
+            <section class="main-news">
+                <h2>College Tech Fest 2026 Begins Next Week</h2>
+
+
+                <p>
+                    The annual technology festival will bring together
+                    students from different departments for coding contests,
+                    project exhibitions and technical events.
+                </p>
+
+
+                <p>
+                    Students can register through the college portal.
+                    Several workshops and competitions are also planned
+                    during the event.
+                </p>
+
+
+                <p>
+                    <strong>Published:</strong> November 20, 2026
+                </p>
+            </section>
+
+
+            <aside class="side-news">
+
+
+                <h3>Latest News</h3>
+
+
+                <div class="article">
+                    <h4>New Computer Lab Inaugurated</h4>
+                    <p>Students will get access to upgraded computer systems.</p>
+                </div>
+
+
+                <div class="article">
+                    <h4>Inter-College Sports Meet</h4>
+                    <p>The sports meet will be held later this month.</p>
+                </div>
+
+
+                <div class="article">
+                    <h4>Workshop on Artificial Intelligence</h4>
+                    <p>A special AI workshop has been announced for students.</p>
+                </div>
+
+
+            </aside>
+
+
+        </div>
+
+
+    </div>
+
+
+    <footer>
+        <p>&copy; 2026 Campus News Portal | All Rights Reserved</p>
+    </footer>
+
+
+</body>
+
+
+</html>

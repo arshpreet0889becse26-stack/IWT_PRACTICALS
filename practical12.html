@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+
+
+<head>
+    <title>Student Profile</title>
+
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f5f9;
+            color: #333;
+        }
+
+
+        /* Element selector */
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+
+        /* Class selector */
+        .profile {
+            width: 70%;
+            margin: 30px auto;
+            padding: 25px;
+            background-color: white;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+        }
+
+
+        /* ID selector */
+        #name {
+            color: purple;
+            font-size: 28px;
+        }
+
+
+        /* Attribute selector */
+        input[type="email"] {
+            border: 2px solid #2563eb;
+            padding: 8px;
+        }
+
+
+        /* Combined selector */
+        .profile h2 {
+            color: darkgreen;
+        }
+
+
+        .profile p {
+            font-size: 17px;
+        }
+
+
+        /* Specificity example */
+
+
+        p {
+            color: gray;
+        }
+
+
+        .special {
+            color: orange;
+        }
+
+
+        #important {
+            color: red;
+        }
+
+
+        /* Inheritance */
+        .skills {
+            color: #444;
+            font-size: 17px;
+        }
+
+
+        .skills li {
+            margin: 8px;
+        }
+
+
+        label {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+
+<body>
+
+
+    <h1>Student Profile</h1>
+
+
+    <div class="profile">
+
+
+        <h2 id="name">Arshpreet Kaur</h2>
+
+
+        <p>
+            I am a Computer Science Engineering student.
+        </p>
+
+
+        <p class="special">
+            I am interested in programming and web development.
+        </p>
+
+
+        <p id="important">
+            My main area of interest is technology.
+        </p>
+
+
+
+
+        <h2>My Skills</h2>
+
+
+        <div class="skills">
+
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>C Programming</li>
+                <li>Problem Solving</li>
+            </ul>
+
+
+        </div>
+
+
+
+
+        <h2>Contact</h2>
+
+
+        <label for="email">Email:</label>
+
+
+        <input type="email" id="email" placeholder="Enter your email">
+
+
+    </div>
+
+
+</body>
+
+
+</html>

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Corner</title>
+
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            color: #222;
+        }
+
+
+        header {
+            background-color: #183153;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+
+        header h1 {
+            margin: 0;
+        }
+
+
+        nav {
+            background-color: #10243d;
+            text-align: center;
+            padding: 15px;
+        }
+
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+
+        /* Pseudo-class */
+        nav a:hover {
+            color: #ffd166;
+        }
+
+
+        .container {
+            width: 90%;
+            max-width: 900px;
+            margin: 30px auto;
+        }
+
+
+        .welcome {
+            background-color: white;
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+        }
+
+
+        /* Pseudo-element */
+        .welcome h2::before {
+            content: "★ ";
+            color: #f4b400;
+        }
+
+
+        /* Pseudo-element */
+        .welcome h2::after {
+            content: " ★";
+            color: #f4b400;
+        }
+
+
+        .cards {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+
+        .card {
+            background-color: white;
+            padding: 20px;
+            flex: 1 1 250px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+
+
+        /* Pseudo-class */
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+        }
+
+
+        .card h3 {
+            margin-top: 0;
+        }
+
+
+        /* Pseudo-class */
+        .card:first-child {
+            border-top: 4px solid #183153;
+        }
+
+
+        form {
+            background-color: white;
+            padding: 25px;
+            margin-top: 25px;
+            border-radius: 8px;
+        }
+
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0 15px;
+            border: 1px solid #bbb;
+            border-radius: 5px;
+        }
+
+
+        /* Pseudo-class */
+        input:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #183153;
+            box-shadow: 0 0 5px rgba(24, 49, 83, 0.3);
+        }
+
+
+        button {
+            background-color: #183153;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+
+        /* Pseudo-class */
+        button:hover {
+            background-color: #0f2139;
+        }
+
+
+        footer {
+            margin-top: 30px;
+            background-color: #183153;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+
+        /* Pseudo-element */
+        footer p::after {
+            content: " | Student Corner";
+        }
+    </style>
+</head>
+
+
+<body>
+
+
+    <header>
+        <h1>Student Corner</h1>
+        <p>Useful information for college students</p>
+    </header>
+
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Courses</a>
+        <a href="#">Events</a>
+        <a href="#">Contact</a>
+    </nav>
+
+
+    <div class="container">
+
+
+        <section class="welcome">
+            <h2>Welcome Students</h2>
+            <p>
+                Explore useful resources, upcoming events and
+                important information for your college journey.
+            </p>
+        </section>
+
+
+        <section class="cards">
+
+
+            <div class="card">
+                <h3>Courses</h3>
+                <p>
+                    Find information about your courses,
+                    subjects and study resources.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <h3>Events</h3>
+                <p>
+                    Check upcoming college events,
+                    workshops and competitions.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <h3>Resources</h3>
+                <p>
+                    Access useful notes, academic material
+                    and other student resources.
+                </p>
+            </div>
+
+
+        </section>
+
+
+        <form>
+            <h2>Contact Us</h2>
+
+
+            <label>Name:</label>
+            <input type="text" placeholder="Enter your name">
+
+
+            <label>Email:</label>
+            <input type="email" placeholder="Enter your email">
+
+
+            <label>Message:</label>
+            <textarea rows="4" placeholder="Enter your message"></textarea>
+
+
+            <button type="submit">Send Message</button>
+        </form>
+
+
+    </div>
+
+
+    <footer>
+        <p>&copy; 2026</p>
+    </footer>
+
+
+</body>
+
+
+</html>

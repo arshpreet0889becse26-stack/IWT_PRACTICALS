@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Portal</title>
+
+    <style>
+        /* General Styling */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fb;
+            color: #222;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: #183153;
+            padding: 15px 30px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        /* Welcome Section */
+        .welcome {
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+        }
+
+        .welcome h1 {
+            color: #183153;
+        }
+
+        /* Button */
+        button {
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 7px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #174db3;
+        }
+
+        /* Cards */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 22px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .card h3 {
+            color: #183153;
+        }
+
+        /* Form */
+        form {
+            background-color: white;
+            padding: 25px;
+            margin-top: 30px;
+            border-radius: 12px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #bbb;
+            border-radius: 6px;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        /* Feedback Message */
+        .feedback {
+            display: none;
+            margin-top: 15px;
+            padding: 12px;
+            background-color: #e8f5e9;
+            border-left: 4px solid #2e7d32;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #555;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 750px) {
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Menu -->
+    <nav>
+
+        <div class="logo">
+            MyCollege Portal
+        </div>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#courses">Courses</a>
+            <a href="#feedback">Feedback</a>
+        </div>
+
+    </nav>
+
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <!-- Home Section -->
+        <section id="home" class="welcome">
+
+            <h1>Welcome to Student Portal</h1>
+
+            <p>
+                Access your courses, assignments and student
+                services from one place.
+            </p>
+
+            <button onclick="welcomeMessage()">
+                Get Started
+            </button>
+
+        </section>
+
+
+        <!-- Courses / Services Section -->
+        <section id="courses">
+
+            <h2>Student Services</h2>
+
+            <div class="cards">
+
+                <!-- Card 1 -->
+                <article class="card">
+
+                    <h3>My Courses</h3>
+
+                    <p>
+                        View your registered courses
+                        and learning material.
+                    </p>
+
+                    <button>
+                        View Courses
+                    </button>
+
+                </article>
+
+
+                <!-- Card 2 -->
+                <article class="card">
+
+                    <h3>Assignments</h3>
+
+                    <p>
+                        Check pending assignments
+                        and submission dates.
+                    </p>
+
+                    <button>
+                        Open Assignments
+                    </button>
+
+                </article>
+
+
+                <!-- Card 3 -->
+                <article class="card">
+
+                    <h3>Attendance</h3>
+
+                    <p>
+                        Check your attendance
+                        and academic progress.
+                    </p>
+
+                    <button>
+                        View Attendance
+                    </button>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Feedback Form -->
+        <section id="feedback">
+
+            <form onsubmit="submitFeedback(event)">
+
+                <h2>Feedback Form</h2>
+
+                <!-- Name -->
+                <label for="name">
+                    Name
+                </label>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    required
+                >
+
+
+                <!-- Email -->
+                <label for="email">
+                    Email
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+
+                <!-- Feedback -->
+                <label for="message">
+                    Feedback
+                </label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Enter your feedback"
+                    required
+                ></textarea>
+
+                <br><br>
+
+                <button type="submit">
+                    Submit Feedback
+                </button>
+
+
+                <!-- Feedback Success Message -->
+                <div id="feedbackMessage" class="feedback">
+                    Thank you! Your feedback has been submitted successfully.
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            &copy; 2026 MyCollege Student Portal
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script>
+
+        function welcomeMessage() {
+
+            alert("Welcome to the Student Portal!");
+
+        }
+
+
+        function submitFeedback(event) {
+
+            event.preventDefault();
+
+            document.getElementById("feedbackMessage").style.display = "block";
+
+        }
+
+    </script>
+
+</body>
+
+</html>
