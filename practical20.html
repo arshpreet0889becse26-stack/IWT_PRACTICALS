@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitkara University</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+        }
+
+        header {
+            background-color: #17365d;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #222;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffc107;
+        }
+
+        .container {
+            width: 90%;
+            margin: 30px auto;
+        }
+
+        .hero {
+            background-color: #dceeff;
+            padding: 40px;
+            text-align: center;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+
+        .hero button {
+            background-color: #17365d;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .cards {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: white;
+            padding: 20px;
+            flex: 1 1 250px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .card a {
+            color: #17365d;
+            font-weight: bold;
+        }
+
+        .contact {
+            background-color: white;
+            padding: 25px;
+            margin-top: 30px;
+            border-radius: 10px;
+        }
+
+        footer {
+            background-color: #17365d;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Chitkara University</h1>
+        <p>Explore Your Potential | Create Your Future</p>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="dashboard.html">Home</a>
+        <a herf="about-us.html">About Us</a>
+        <a href="admissons.html">Admissions</a>
+        <a href="our-courses.html">Courses</a>
+        <a href="contact-us.html">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- Welcome Section -->
+        <div class="hero">
+            <h2>Welcome to Chitkara University</h2>
+            <p>Empowering students through innovation, knowledge and excellence.</p>
+            <button>Apply Now</button>
+        </div>
+
+        <!-- Academic Programs -->
+        <h2>Our Academic Programs</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="https://placehold.co/400x200/17365d/ffffff?text=Computer+Science" alt="Computer Science">
+                <h3>Computer Science</h3>
+                <p>Explore programming, artificial intelligence and software development.</p>
+                <a href="computer.html">Read More</a>
+            </div>
+
+            <div class="card">
+                <img src="https://placehold.co/400x200/287a91/ffffff?text=Engineering" alt="Engineering">
+                <h3>Engineering</h3>
+                <p>Learn engineering principles and develop innovative solutions.</p>
+                <a href="engineering-department.html">Read More</a>
+            </div>
+
+            <div class="card">
+                <img src="https://placehold.co/400x200/526b43/ffffff?text=Management" alt="Management">
+                <h3>Management</h3>
+                <p>Develop business knowledge, leadership and management skills.</p>
+                <a href="business.html">Read More</a>
+            </div>
+
+        </div>
+
+        <!-- Contact Section -->
+        <div class="contact">
+            <h2>Contact Us</h2>
+
+            <p><strong>Email:</strong> info@chitkara.edu.in</p>
+            <p><strong>Location:</strong> Punjab, India</p>
+
+            <a href="reach-us.html">Visit Contact Page</a>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Chitkara University. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
