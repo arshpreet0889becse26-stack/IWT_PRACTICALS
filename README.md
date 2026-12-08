@@ -1,8 +1,8 @@
-# 🌐 Internet and Web Technology (IWT) Practicals
+# 🌐 Introduction to Web Technologies (IWT) Practicals
 
 **B.Tech Computer Science & Engineering | Chitkara University**
 
-This repository contains my practical work and assignments completed as part of the **Internet and Web Technology (IWT)** course during my first year of B.Tech CSE.
+This repository contains my practical work and assignments completed as part of the **Introduction to Web Technologies (IWT)** course during my first year of B.Tech CSE.
 
 ## 📚 Technologies Used
 
